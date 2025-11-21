@@ -1,0 +1,5 @@
+{
+  "name": "WinForms Style Purchase Request",
+  "description": "A dense, data-heavy ERP interface replicating a classic Windows Forms Purchase Request screen using React and Tailwind CSS.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quản lý Yêu cầu Mua hàng</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              win: {
+                bg: '#dfe8f6',       // Classic WinForms blue background
+                panel: '#ffffff',
+                header: '#99b4d1',   // Active header gradient start
+                headerText: '#1e395b', // Dark blue header text
+                border: '#a3bde3',
+                input: '#ffffff',
+                text: '#000000',
+                label: '#15428b',    // Deep blue for labels
+              }
+            },
+            fontSize: {
+              'xxs': '0.65rem',
+              'xs': '0.75rem',
+              'sm': '0.8rem',
+              'base': '0.9rem',
+            },
+            boxShadow: {
+              'win': 'inset 1px 1px 0px white, inset -1px -1px 0px #dcdcdc',
+              'input': 'inset 1px 1px 2px #e0e0e0',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom scrollbar to match desktop apps */
+      ::-webkit-scrollbar {
+        width: 10px;
+        height: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f0f0f0; 
+        border-left: 1px solid #e0e0e0;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #cdcdcd; 
+        border: 1px solid #ffffff;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #a6a6a6; 
+      }
+      body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 13px;
+      }
+      input, select, textarea {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      }
+      /* Force standard cursor behavior */
+      .cursor-default { cursor: default; }
+      .cursor-text { cursor: text; }
+      
+      /* Make inputs look like winforms */
+      .win-input {
+        border: 1px solid #b5b8c8;
+        padding: 2px 4px;
+        font-size: 12px;
+        outline: none;
+      }
+      .win-input:focus {
+        border-color: #5b9bd5;
+        background-color: #ffffff;
+      }
+      .win-input[readonly] {
+        background-color: #f8f9fa;
+        color: #444;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-[#dfe8f6] text-slate-800 h-screen overflow-hidden flex flex-col select-none">
+    <div id="root" class="h-full flex flex-col"></div>
+  </body>
+</html>
